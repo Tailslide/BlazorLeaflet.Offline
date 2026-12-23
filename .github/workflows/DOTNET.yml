@@ -25,7 +25,7 @@ jobs:
     - name: Test
       run: dotnet test --no-build --verbosity normal  BlazorLeaflet.Offline
     - name: Pack with dotnet
-      run: dotnet pack BlazorLeaflet.Offline/BlazorLeaflet.Offline.csproj --output nuget-packages --configuration Release --include-symbols
+      run: dotnet pack BlazorLeaflet.Offline/BlazorLeaflet.Offline.csproj --output nuget-packages --configuration Release
     - name: Upload packages
       uses: actions/upload-artifact@v7
       with:
