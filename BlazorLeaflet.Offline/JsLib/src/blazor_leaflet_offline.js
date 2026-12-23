@@ -34,7 +34,12 @@ function onEachFeature(feature, layer) {
     //if (feature.properties && feature.properties.popupContent) {
     //layer.bindPopup(feature.properties.popupContent);
     // display every property
-    layer.bindPopup('<pre>' + JSON.stringify(feature.properties, null, ' ').replace(/[\{\}"]/g, '') + '</pre>');
+    // built when the popup opens; property values are shown as plain text
+    layer.bindPopup(() => {
+        const pre = document.createElement('pre');
+        pre.textContent = JSON.stringify(feature.properties, null, ' ').replace(/[\{\}"]/g, '').replace(/^\n/, '');
+        return pre;
+    });
     //}
 }
 
