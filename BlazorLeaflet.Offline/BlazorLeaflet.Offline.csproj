@@ -6,7 +6,8 @@
     <PackageProjectUrl>https://github.com/Tailslide/BlazorLeaflet.Offline</PackageProjectUrl>
     <Authors>Greg Pringle</Authors>
     <RepositoryUrl>https://github.com/Tailslide/BlazorLeaflet.Offline</RepositoryUrl>
-    <Version>1.2.0</Version>
+    <Version>1.2.1</Version>
+    <PackageReleaseNotes>Feature popups now show property values as plain text. HTML in GeoJSON properties is no longer rendered in popups.</PackageReleaseNotes>
     <RunPostBuildEvent>Always</RunPostBuildEvent>
   </PropertyGroup>
 
